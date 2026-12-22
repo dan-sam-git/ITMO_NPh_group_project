@@ -15,6 +15,9 @@
 │   │       — O'Reilly et al., 2020: МРТ мозга и конечностей in vivo при 50 мТл
 │   └── Magnetic Resonance in Med - 2020 - O’Reilly - In vivo 3D brain ... .md
 │           — краткое описание этой статьи
+├── docs/                   — проектные документы
+│   ├── magnet_sizing.md    — выбор габаритов магнита и области «сканирования»
+│   └── halbach_sizing.py   — расчёт вариантов магнита Хальбаха
 └── HalbachOptimisation/    — внешний репозиторий
 ```
 
