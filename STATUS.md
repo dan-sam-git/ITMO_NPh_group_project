@@ -33,3 +33,8 @@
 - [In vivo 3D brain and extremity MRI at 50 mT using a permanent magnet Halbach array](https://onlinelibrary.wiley.com/doi/full/10.1002/mrm.28396)
     - [pdf link](./articles/Magnetic Resonance in Med - 2020 - O’Reilly - In vivo 3D brain and extremity MRI at 50 mT using a permanent magnet Halbach.pdf)
     - [github](https://github.com/LUMC-LowFieldMRI/HalbachOptimisation)
+
+<!-- STATUS JOURNAL 202612222026 START -->
+# 2026-12-22 20:26
+
+В README добавлено описание структуры репозитория.
