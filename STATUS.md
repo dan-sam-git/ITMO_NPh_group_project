@@ -23,8 +23,6 @@
 
 Ближайшие шаги: Определиться с габаритами и областью «сканирования» релаксометра, продолжить изучение литературы и инструментов моделирования.
 
-----
-
 <!-- STATUS JOURNAL 202612221953 START -->
 # 2026-12-22 20:00
 
@@ -32,6 +30,6 @@
 - [Three-dimensional MRI in a homogenous 27 cm diameter bore Halbach array magnet](https://www.sciencedirect.com/science/article/pii/S1090780719302174)
     - [pdf link](./articles/10.1016@j.jmr.2019.106578.pdf)
 
-- [](https://onlinelibrary.wiley.com/doi/full/10.1002/mrm.28396)
+- [In vivo 3D brain and extremity MRI at 50 mT using a permanent magnet Halbach array](https://onlinelibrary.wiley.com/doi/full/10.1002/mrm.28396)
     - [pdf link](./articles/Magnetic Resonance in Med - 2020 - O’Reilly - In vivo 3D brain and extremity MRI at 50 mT using a permanent magnet Halbach.pdf)
     - [github](https://github.com/LUMC-LowFieldMRI/HalbachOptimisation)
