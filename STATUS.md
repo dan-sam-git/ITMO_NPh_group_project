@@ -38,3 +38,10 @@
 # 2026-12-22 20:26
 
 В README добавлено описание структуры репозитория.
+
+<!-- STATUS JOURNAL 202612222026 START -->
+# 2026-12-22 20:26
+
+Прочитаны обе статьи, краткие описания лежат рядом с PDF:
+- [описание статьи 2019 года](./articles/10.1016@j.jmr.2019.106578.md)
+- [описание статьи 2020 года](<./articles/Magnetic Resonance in Med - 2020 - O’Reilly - In vivo 3D brain and extremity MRI at 50 mT using a permanent magnet Halbach.md>)
